@@ -26,7 +26,7 @@ class LoadPretrainedModels:
         # 'balistoryanalyzer' is the top-level package name
         # f'data.{subfolder}' specifies the nested package for data
         filename = 'pretrained_best_model.pkl'
-        with resources.path(f'balistoryanalyzer.pretrained_models.{subfolder}', filename) as p:
+        with resources.path(f'balistoryanalyzer.pretrained_models.characterner.{subfolder}', filename) as p:
             return str(p)
 
     def load_model(self):
